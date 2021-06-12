@@ -56,7 +56,7 @@ A continuación se detallan las personas que forman parte del equipo para el des
 Se detalla el calendario de las revisiones y versiones del proyecto en cada entregable:
 
 | Sprint | Fecha  | Versión | Descripción  |
-||---|--:|---|
+|---|---|--:|---|
 | 1 | 2021-06-26  | 0.0.1  | Presentación de prototipo de interacción de usuario.  |
 | 2 | 2021-07-17  | 0.1  | Primer entregable funcional del software.  |
 | 3 | 2021-08-07  | 0.5  | Segundo entregable funcional del software.  |
