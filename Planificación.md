@@ -63,10 +63,14 @@ Se detalla el calendario de las revisiones y versiones del proyecto en cada entr
 | 2021-08-28  | 1.0  | Entrega final de la primera versión funcional para el cliente.  |
 
 ## Calendario de actividades
-## Módulos de aplicación
-## Prototipo (aqui van los bocetos)
+
+<< aqui van los issues agrupados por sprint >>
+
 ## Diagrama relación
 << Poner una descripcion aqui >>
 ### Diagrama a nivel conceptual
 ### Diagrama a nivel físico
+## Módulos de aplicación
+## Prototipo (aqui van los bocetos)
+
 
