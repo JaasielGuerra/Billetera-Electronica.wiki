@@ -51,16 +51,16 @@ A continuación se detallan las personas que forman parte del equipo para el des
 | 5 | Carlos Vargas | Scrum Team - Developer Back-end | Es quien lleva a cabo la implementación de la lógica de aplicación. |
 | 5 | Lucas Castañeda | Scrum Team - Analista QA | Encargado de asegurar de que el software funcione correctamente antes de entregarla al cliente.  |
 
-## Calendario de revisiones
+## Calendario de entregables
 
 Se detalla el calendario de las revisiones y versiones del proyecto en cada entregable:
 
-| Fecha  | Versión | Descripción  |
-|---|--:|---|
-| 2021-06-26  | 0.0.1  | Presentación de prototipo de interacción de usuario.  |
-| 2021-07-17  | 0.1  | Primer entregable funcional del software.  |
-| 2021-08-07  | 0.5  | Segundo entregable funcional del software.  |
-| 2021-08-28  | 1.0  | Entrega final de la primera versión funcional para el cliente.  |
+| Sprint | Fecha  | Versión | Descripción  |
+||---|--:|---|
+| 1 | 2021-06-26  | 0.0.1  | Presentación de prototipo de interacción de usuario.  |
+| 2 | 2021-07-17  | 0.1  | Primer entregable funcional del software.  |
+| 3 | 2021-08-07  | 0.5  | Segundo entregable funcional del software.  |
+| 4 | 2021-08-28  | 1.0  | Entrega final de la primera versión funcional para el cliente.  |
 
 ## Calendario de actividades
 
