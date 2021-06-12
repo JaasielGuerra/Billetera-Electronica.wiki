@@ -1,0 +1,24 @@
+# Planificación
+
+### Problema a resolver
+
+Como es de su conocimiento al ir a juegos de feria se debe comprar en cada juego el ingreso o en otras se compra un
+paquete de tickets y se puede accedes a cierto numero de juegos. Pero se tiene un parque que ya no quiere utilizar
+efectivo, en su lugar quiere utilizar una aplicación que funcione como una billetera electrónica.
+
+**El escenario es el siguiente:**
+
+El usuario por medio de la aplicación deberá comprar un paquete, los paquetes pueden ser:
+- 10 juegos
+- 20 juegos
+- Sin restricción (sin límite de juegos)
+
+Luego el usuario podrá utilizar su teléfono para pagar el uso de cada uno de los juegos con solo acercar su teléfono, esto
+ocasiona que se descuente cada juego hasta terminar su saldo en caso se compro un paquete con limite o si es el caso sin
+restricción permitir el uso de los juegos de forma indefinida de veces.
+Si se quiere comprar otro paquete se puede hacer.
+La compra puede hacerse solo de forma electrónica o tarjeta de crédito/débito
+En el escenario del parque de juegos se debe llevar el control de los ingresos, cortes de caja diarios y llevar una
+estadística de los juegos utilizados y cantidad de juegos utilizados por los paquetes sin restricción, esta última estadística
+es vital para ver la rentabilidad de este tipo de compra.
+
