@@ -68,8 +68,8 @@ Se detalla el calendario de las revisiones y versiones del proyecto en cada entr
 
 ## Diagrama relación
 << Poner una descripcion aqui >>
-### Diagrama a nivel de módulo
-### Diagrama a nivel de entidad
+### Diagrama a nivel conceptual
+### Diagrama a nivel fisico
 ## Módulos de aplicación
 ## Prototipo (aqui van los bocetos)
 
