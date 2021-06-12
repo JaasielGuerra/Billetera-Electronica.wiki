@@ -32,5 +32,14 @@ que permiten cumplir con los objetivos de negocio del cliente.
 
 ![scrum](https://static-blog.iebschool.com/blog/wp-content/uploads/2021/04/como-funciona-scrum.png)
 
-##
+## Equipo
+
+A continuación se detallan las personas que forman parte del equipo para el desarrollo del proyecto:
+
+| NOMBRE  | ROL  | DESCRIPCION  |
+|---|--:|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
 
