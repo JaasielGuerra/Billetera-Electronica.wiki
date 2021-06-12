@@ -1,6 +1,6 @@
 # Planificación
 
-### Problema a resolver
+## Problema a resolver
 
 Como es de su conocimiento al ir a juegos de feria se debe comprar en cada juego el ingreso o en otras se compra un
 paquete de tickets y se puede accedes a cierto numero de juegos. Pero se tiene un parque que ya no quiere utilizar
@@ -21,4 +21,16 @@ La compra puede hacerse solo de forma electrónica o tarjeta de crédito/débito
 En el escenario del parque de juegos se debe llevar el control de los ingresos, cortes de caja diarios y llevar una
 estadística de los juegos utilizados y cantidad de juegos utilizados por los paquetes sin restricción, esta última estadística
 es vital para ver la rentabilidad de este tipo de compra.
+
+## Metodología
+
+Para el desarrollo de este proyecto, se planea implementar la metodología ágil Scrum, debido al modelo iterativo que se realiza
+para llevar a cabo entregables al cliente que ha solicitado el desarrollo de este proyecto.
+
+Es por ello que Scrum se adapta a este proyecto, el equipo tiene como foco entregar valor y dar resultados de calidad en poco tiempo
+que permiten cumplir con los objetivos de negocio del cliente.
+
+![scrum](https://static-blog.iebschool.com/blog/wp-content/uploads/2021/04/como-funciona-scrum.png)
+
+##
 
