@@ -32,11 +32,12 @@ que permiten cumplir con los objetivos de negocio del cliente.
 
 ![scrum](https://static-blog.iebschool.com/blog/wp-content/uploads/2021/04/como-funciona-scrum.png)
 
-## Plan de ejecución del Scrum
+## Planeación del sprint
 
-A continuación se describe el plan para la ejecución de cada Scrum:
+A continuación se describe el plan para la ejecución de cada Sprint:
 
-Según lo solicitado por el cliente, se ha estimado un tiempo de 3 meses para el desarrollo del proyecto
+Según lo solicitado por el cliente, se ha estimado un tiempo de 3 meses para el desarrollo del proyecto, y dado este tiempo se ha llevado
+a cabo con por el Scrum Master y Scrum Team que se harán sprint de 3 semanas, de esta manera quedaría la planificación para realizar un total de 4 sprint.
 
 ## Equipo
 
