@@ -57,10 +57,10 @@ Se detalla el calendario de las revisiones y versiones del proyecto en cada entr
 
 | Fecha  | Versión | Descripción  |
 |---|--:|---|
-| 2021-06-26  | 0.1  | Presentación de prototipo de interacción de usuario.  |
-| 2021-07-17  |   | Primer entregable funcional del software.  |
-| 2021-08-07  |   | Segundo entregable funcional del software.  |
-| 2021-08-28  |   | Entrega final de la primera versión funcional para el cliente.  |
+| 2021-06-26  | 0.0.1  | Presentación de prototipo de interacción de usuario.  |
+| 2021-07-17  | 0.1  | Primer entregable funcional del software.  |
+| 2021-08-07  | 0.5  | Segundo entregable funcional del software.  |
+| 2021-08-28  | 1.0  | Entrega final de la primera versión funcional para el cliente.  |
 
 ## Calendario de actividades
 ## Módulos de aplicación
