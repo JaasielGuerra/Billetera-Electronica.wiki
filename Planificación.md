@@ -32,6 +32,12 @@ que permiten cumplir con los objetivos de negocio del cliente.
 
 ![scrum](https://static-blog.iebschool.com/blog/wp-content/uploads/2021/04/como-funciona-scrum.png)
 
+## Plan de ejecución del Scrum
+
+A continuación se describe el plan para la ejecución de cada Scrum:
+
+Según lo solicitado por el cliente, se ha estimado un tiempo de 3 meses para el desarrollo del proyecto
+
 ## Equipo
 
 A continuación se detallan las personas que forman parte del equipo para el desarrollo del proyecto:
@@ -39,11 +45,12 @@ A continuación se detallan las personas que forman parte del equipo para el des
 | # | NOMBRE  | ROL  | RESPONSABILIDAD  |
 |---|---|---|---|
 | 1 | Jaasiel Guerra  | Scrum Master  | Gestionar todo el proceso Scrum, asegurándose de que el proceso se lleve a cabo correctamente, asignar tareas, medir tiempos, facilitar reuniones.  |
-| 2 | Yancarlos Guevara  | Diseñador UI/UX  | Encargado del diseño de la interfaz y experiencia de usuario.  |
-| 3 | Otonial Mosqueda | Developer Front-end  | Responsable de llevar a cabo la implementación de los diseños UI.  |
-| 5 | Carlos Vargas | Developer Back-end | Es quien lleva a cabo la implementación de la lógica de aplicación. |
-| 5 | Lucas Castañeda | Analista QA | Encargado de asegurar de que el software funcione correctamente antes de entregarla al cliente.  |
+| 2 | Yancarlos Guevara  | Scrum Team - Diseñador UI/UX  | Encargado del diseño de la interfaz y experiencia de usuario.  |
+| 3 | Otonial Mosqueda | Scrum Team - Developer Front-end  | Responsable de llevar a cabo la implementación de los diseños UI.  |
+| 5 | Carlos Vargas | Scrum Team - Developer Back-end | Es quien lleva a cabo la implementación de la lógica de aplicación. |
+| 5 | Lucas Castañeda | Scrum Team - Analista QA | Encargado de asegurar de que el software funcione correctamente antes de entregarla al cliente.  |
 
+## Calendario de revisiones
 ## Calendario de actividades
 ## Módulos de aplicación
 ## Prototipo (aqui van los bocetos)
