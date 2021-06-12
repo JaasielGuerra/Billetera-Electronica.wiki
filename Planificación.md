@@ -52,6 +52,16 @@ A continuación se detallan las personas que forman parte del equipo para el des
 | 5 | Lucas Castañeda | Scrum Team - Analista QA | Encargado de asegurar de que el software funcione correctamente antes de entregarla al cliente.  |
 
 ## Calendario de revisiones
+
+Se detalla el calendario de las revisiones y versiones del proyecto en cada entregable:
+
+| Fecha  | Versión | Descripción  |
+|---|--:|---|
+| 2021-06-26  | 0.1  | Presentación de prototipo de interacción de usuario.  |
+| 2021-07-17  |   | Primer entregable funcional del software.  |
+| 2021-08-07  |   | Segundo entregable funcional del software.  |
+| 2021-08-28  |   | Entrega final de la primera versión funcional para el cliente.  |
+
 ## Calendario de actividades
 ## Módulos de aplicación
 ## Prototipo (aqui van los bocetos)
