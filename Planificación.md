@@ -44,3 +44,11 @@ A continuación se detallan las personas que forman parte del equipo para el des
 | 5 | Carlos Vargas | Developer Back-end | Es quien lleva a cabo la implementación de la lógica de aplicación. |
 | 5 | Lucas Castañeda | Analista QA | Encargado de asegurar de que el software funcione correctamente antes de entregarla al cliente.  |
 
+## Calendario de actividades
+## Módulos de aplicación
+## Prototipo (aqui van los bocetos)
+## Diagrama relación
+<<Poner una descripcion aqui>>
+### Diagrama a nivel conceptual
+### Diagrama a nivel físico
+
