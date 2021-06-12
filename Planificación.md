@@ -36,10 +36,11 @@ que permiten cumplir con los objetivos de negocio del cliente.
 
 A continuación se detallan las personas que forman parte del equipo para el desarrollo del proyecto:
 
-| NOMBRE  | ROL  | DESCRIPCION  |
-|---|--:|---|
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
+| # | NOMBRE  | ROL  | RESPONSABILIDAD  |
+|---|---|---|---|
+| 1 | Jaasiel Guerra  | Scrum Master  | Gestionar todo el proceso Scrum, asegurándose de que el proceso se lleve a cabo correctamente, asignar tareas, medir tiempos, facilitar reuniones.  |
+| 2 |   |   |   |
+| 3 |   |   |   |
+| 5 |   |   |   |
+| 5 |   |   |   |
 
