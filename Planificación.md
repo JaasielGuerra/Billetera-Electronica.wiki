@@ -48,7 +48,7 @@ A continuación se detallan las personas que forman parte del equipo para el des
 ## Módulos de aplicación
 ## Prototipo (aqui van los bocetos)
 ## Diagrama relación
-<<Poner una descripcion aqui>>
+<< Poner una descripcion aqui >>
 ### Diagrama a nivel conceptual
 ### Diagrama a nivel físico
 
