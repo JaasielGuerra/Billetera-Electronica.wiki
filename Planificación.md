@@ -39,8 +39,8 @@ A continuación se detallan las personas que forman parte del equipo para el des
 | # | NOMBRE  | ROL  | RESPONSABILIDAD  |
 |---|---|---|---|
 | 1 | Jaasiel Guerra  | Scrum Master  | Gestionar todo el proceso Scrum, asegurándose de que el proceso se lleve a cabo correctamente, asignar tareas, medir tiempos, facilitar reuniones.  |
-| 2 |   |   |   |
-| 3 |   |   |   |
-| 5 |   |   |   |
-| 5 |   |   |   |
+| 2 | Yancarlos Guevara  | Diseñador UI/UX  | Encargado del diseño de la interfaz y experiencia de usuario.  |
+| 3 | Otonial Mosqueda | Developer Front-end  | Responsable de llevar a cabo la implementación de los diseños UI.  |
+| 5 | Carlos Vargas |   | Developer Back-end |
+| 5 | Lucas Castañeda | Analista QA | Encargado de asegurar de que el software funcione correctamente antes de entregarla al cliente.  |
 
