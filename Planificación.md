@@ -69,7 +69,9 @@ Se detalla el calendario de las revisiones y versiones del proyecto en cada entr
 ## Diagrama relación
 << Poner una descripcion aqui >>
 ### Diagrama a nivel conceptual
+<< Aqui van las entidades solo relacionadas con flechas y agrupadas por modulo >>
 ### Diagrama a nivel fisico
+<< Aqui van las entidades con sus campos y su respectiva relacion fisica >>
 ## Módulos de aplicación
 ## Prototipo (aqui van los bocetos)
 
