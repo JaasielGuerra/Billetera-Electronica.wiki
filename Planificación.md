@@ -99,11 +99,9 @@ Se detallan los módulos se se han identificado según el problema planteado por
 
 | #  | Módulo  |  Funciones esperadas |
 |---|---|---|
-| 1  |  Modulo de ventas |En este módulo se deben contemplar las siguientes funciones: 1. Control del registro de clientes. 2. Reserva de crédito según paquete de juegos armado, este crédito debe poder ser limitado o limitado. 3. El cliente puede reservar un paquete de juegos cuando quiera, esto lo lleva a tener otra crédito más. |
-| 2  |   |   |
-| 3  |   |   |
-|   |   |   |
-
+| 1  |  Modulo de ventas |En este módulo se deben contemplar las siguientes funciones: 1. Control del registro de clientes. 2. Reserva de crédito según paquete de juegos armado, este crédito debe poder ser limitado o limitado. 3. El cliente puede reservar un paquete de juegos cuando quiera, esto lo lleva a tener otra crédito más. 4. El personal del parque como administrador, debe poder armar las tarifas correspondientes (ticket) según juego, en base a tiempo y precio. 5. El cobro al cliente debe ser con tarjeta crédito/débito. 6. Generar código QR del crédito, para que el cliente pueda canjear su saldo por juegos.|
+| 2  | Módulo de administración parque | Este módulo es del lado administrativo, debe cumplir con lo siguiente: 1. Configuración de los datos del parque. 2 .Administración de los distintos juegos que quieran registrar en la aplicación para su posterior alquiler. 3. Reporte de estadística de los juegos más usados por fecha y tipo de crédito (ilimitado, limitado). |
+| 3  | Módulo de caja  | Este módulo debe cumplir con las siguientes necesidades: 1. Control de los ingresos (ventas/alquiler de los juegos) diarios. 2. Realización de apertura de caja por día. 3. Administración de las cajas que el parque tiene. 4. Realización de cierre de caja y su respectivo cuadre final por día.  |
 
 ## Prototipo (aqui van los bocetos)
 
