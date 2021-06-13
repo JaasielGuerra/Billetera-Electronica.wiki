@@ -62,9 +62,15 @@ Se detalla el calendario de las revisiones y versiones del proyecto en cada entr
 | 3 | 2021-08-07  | 0.5  | Segundo entregable funcional del software.  |
 | 4 | 2021-08-28  | 1.0  | Entrega final de la primera versión funcional para el cliente.  |
 
-## Calendario de actividades
+## Cronograma de actividades
 
-<< aqui van los issues agrupados por sprint >>
+### Sprint 1
+| Actividad  | Previsualización  | Commit  |
+|---|--:|---|
+| [Documento de planificacion](https://github.com/JaasielGuerra/Billetera-Electronica/issues/1)  | ![act1](https://github.com/JaasielGuerra/Billetera-Electronica/blob/master/imagenes/act1.png)  | [Planificación](https://github.com/JaasielGuerra/Billetera-Electronica/wiki/Planificaci%C3%B3n) |
+|   |   |   |
+|   |   |   |
+|   |   |   |
 
 ## Diagrama relación
 << Poner una descripcion aqui >>
