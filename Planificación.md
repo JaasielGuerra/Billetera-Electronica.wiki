@@ -70,7 +70,7 @@ Se detalla el calendario de las revisiones y versiones del proyecto en cada entr
 | [Documento de planificacion](https://github.com/JaasielGuerra/Billetera-Electronica/issues/1)  | ![act1](https://github.com/JaasielGuerra/Billetera-Electronica/blob/master/imagenes/act1.png)  | [Planificación](https://github.com/JaasielGuerra/Billetera-Electronica/wiki/Planificaci%C3%B3n) |
 | [Identificacion de modulos](https://github.com/JaasielGuerra/Billetera-Electronica/issues/2)  | ![ACT2](https://github.com/JaasielGuerra/Billetera-Electronica/blob/master/imagenes/act2.png)  |  [issue#2](https://github.com/JaasielGuerra/Billetera-Electronica/commit/f9b92691edd34050f1f8c57c6bd3accb4a81d929) |
 | [Realización modelo ER](https://github.com/JaasielGuerra/Billetera-Electronica/issues/3)  | ![act3](https://github.com/JaasielGuerra/Billetera-Electronica/blob/master/imagenes/act3.png)  | [issue#3](https://github.com/JaasielGuerra/Billetera-Electronica/commit/d2c319d926501ec108e85785115a462f66d0bf1b)  |
-|   |   |   |
+| [Identificacion de vistas de usuario](https://github.com/JaasielGuerra/Billetera-Electronica/issues/4)  | ![act4](https://github.com/JaasielGuerra/Billetera-Electronica/blob/master/imagenes/act4.png)  | [issue#4](https://github.com/JaasielGuerra/Billetera-Electronica/issues/4) |
 
 ### Sprint 2
 __En desarrollo...__
