@@ -72,6 +72,15 @@ Se detalla el calendario de las revisiones y versiones del proyecto en cada entr
 | [Realización modelo ER](https://github.com/JaasielGuerra/Billetera-Electronica/issues/3)  | ![act3](https://github.com/JaasielGuerra/Billetera-Electronica/blob/master/imagenes/act3.png)  | [issue#3](https://github.com/JaasielGuerra/Billetera-Electronica/commit/0af26edaf36a0b3b415ab98876b804aa1065c7af)  |
 |   |   |   |
 
+### Sprint 2
+__En desarrollo...__
+
+### Sprint 3
+__En desarrollo...__
+
+### Sprint 4
+__En desarrollo...___
+
 ## Diagrama relación
 
 Se detallan los diagramas que representan de forma gráfica los distintos módulos identificados y su relación con cada uno de ellos, según lo planteado por el cliente.
