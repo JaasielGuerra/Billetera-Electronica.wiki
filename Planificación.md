@@ -115,20 +115,20 @@ Bocetos del concepto UI para la aplicación:
 
 [Ir a prototipo](https://jaasielguerra745705.invisionapp.com/overview/CARTERA-ELECTRONICA-ckpvnio0a0v7r018kc4o396mk/screens?sortBy=1&sortOrder=1&viewLayout=2) 
 
-1. Ingreso a la app
+Ingreso a la app
 ![1](https://github.com/JaasielGuerra/Billetera-Electronica/blob/master/imagenes/bocetos/ingreso.png)
 
-2. Vista principal, créditos cliente
+Vista principal, créditos cliente
 ![2](https://github.com/JaasielGuerra/Billetera-Electronica/blob/master/imagenes/bocetos/credito.png)
 
-3. Nuevo crédito
+Nuevo crédito
 ![3](https://github.com/JaasielGuerra/Billetera-Electronica/blob/master/imagenes/bocetos/nuevo.png)
 
-4. Cobrar crédito
+Cobrar crédito
 ![4](https://github.com/JaasielGuerra/Billetera-Electronica/blob/master/imagenes/bocetos/cobrar.png)
 
-5. Ver crédito
+Ver crédito
 ![5](https://github.com/JaasielGuerra/Billetera-Electronica/blob/master/imagenes/bocetos/ver.png)
 
-6. Editar paquete de juegos
+Editar paquete de juegos
 ![6](https://github.com/JaasielGuerra/Billetera-Electronica/blob/master/imagenes/bocetos/editar.png)
