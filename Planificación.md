@@ -99,8 +99,7 @@ Se detallan los módulos se se han identificado según el problema planteado por
 
 | #  | Módulo  |  Funciones esperadas |
 |---|---|---|
-| 1  |  Modulo de ventas |
-En este módulo se deben contemplar las siguientes funciones: 1. Control del registro de clientes. 2. Reserva de crédito según paquete de juegos armado, este crédito debe poder ser limitado o limitado. 3. El cliente puede reservar un paquete de juegos cuando quiera, esto lo lleva a tener otra crédito más. |
+| 1  |  Modulo de ventas |En este módulo se deben contemplar las siguientes funciones: 1. Control del registro de clientes. 2. Reserva de crédito según paquete de juegos armado, este crédito debe poder ser limitado o limitado. 3. El cliente puede reservar un paquete de juegos cuando quiera, esto lo lleva a tener otra crédito más. |
 | 2  |   |   |
 | 3  |   |   |
 |   |   |   |
