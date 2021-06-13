@@ -73,7 +73,9 @@ Se detalla el calendario de las revisiones y versiones del proyecto en cada entr
 |   |   |   |
 
 ## Diagrama relación
-<< Poner una descripcion aqui >>
+
+Se detallan los diagramas que representan de forma gráfica los distintos módulos identificados y su relación con cada uno de ellos, según lo planteado por el cliente.
+
 ### Diagrama a nivel conceptual
 << Aqui van las entidades solo relacionadas con flechas y agrupadas por modulo >>
 ### Diagrama a nivel fisico
