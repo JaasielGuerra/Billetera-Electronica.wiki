@@ -66,7 +66,7 @@ Se detalla el calendario de las revisiones y versiones del proyecto en cada entr
 
 ### Sprint 1
 | Actividad  | Previsualización  | Commit  |
-|---|--:|---|
+|---|---|---|
 | [Documento de planificacion](https://github.com/JaasielGuerra/Billetera-Electronica/issues/1)  | ![act1](https://github.com/JaasielGuerra/Billetera-Electronica/blob/master/imagenes/act1.png)  | [Planificación](https://github.com/JaasielGuerra/Billetera-Electronica/wiki/Planificaci%C3%B3n) |
 |   |   |   |
 |   |   |   |
