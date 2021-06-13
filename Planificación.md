@@ -79,7 +79,7 @@ __En desarrollo...__
 __En desarrollo...__
 
 ### Sprint 4
-__En desarrollo...___
+__En desarrollo...__
 
 ## Diagrama relación
 
