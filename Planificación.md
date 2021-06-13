@@ -94,6 +94,20 @@ Se detallan los diagramas que representan de forma gráfica los distintos módul
 ![modelo-er](https://github.com/JaasielGuerra/Billetera-Electronica/blob/master/imagenes/diagrama-er.jpg)
 
 ## Módulos de aplicación
+
+Se detallan los módulos se se han identificado según el problema planteado por el cliente:
+
+| #  | Módulo  |  Funciones esperadas |
+|---|---|---|
+| 1  |  Modulo de ventas | En este módulo se deben contemplar las siguientes funciones
+- Control del registro de clientes
+- Reserva de crédito según paquete de juegos armado, este crédito debe poder ser limitado o limitado
+- El cliente puede reservar un paquete de juegos cuando quiera, esto lo lleva a tener otra crédito más |
+| 2  |   |   |
+| 3  |   |   |
+|   |   |   |
+
+
 ## Prototipo (aqui van los bocetos)
 
 
