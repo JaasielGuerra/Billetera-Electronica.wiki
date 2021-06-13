@@ -103,6 +103,10 @@ Se detallan los módulos se se han identificado según el problema planteado por
 | 2  | Módulo de administración parque | Este módulo es del lado administrativo, debe cumplir con lo siguiente: 1. Configuración de los datos del parque. 2 .Administración de los distintos juegos que quieran registrar en la aplicación para su posterior alquiler. 3. Reporte de estadística de los juegos más usados por fecha y tipo de crédito (ilimitado, limitado). |
 | 3  | Módulo de caja  | Este módulo debe cumplir con las siguientes necesidades: 1. Control de los ingresos (ventas/alquiler de los juegos) diarios. 2. Realización de apertura de caja por día. 3. Administración de las cajas que el parque tiene. 4. Realización de cierre de caja y su respectivo cuadre final por día.  |
 
-## Prototipo (aqui van los bocetos)
+## Prototipo
+
+Diagrama de las vistas a nivel jerárquico, según interacción de usuario:
+
+![diagrama-vistas](https://github.com/JaasielGuerra/Billetera-Electronica/blob/master/imagenes/diagrama-vistas.jpg) 
 
 
