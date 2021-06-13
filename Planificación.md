@@ -77,9 +77,13 @@ Se detalla el calendario de las revisiones y versiones del proyecto en cada entr
 Se detallan los diagramas que representan de forma gráfica los distintos módulos identificados y su relación con cada uno de ellos, según lo planteado por el cliente.
 
 ### Diagrama a nivel conceptual
-<< Aqui van las entidades solo relacionadas con flechas y agrupadas por modulo >>
+
+![modelo-relacion](https://github.com/JaasielGuerra/Billetera-Electronica/blob/master/imagenes/diagrama-relacion-modulos.jpg)
+
 ### Diagrama a nivel fisico
-<< Aqui van las entidades con sus campos y su respectiva relacion fisica >>
+
+![modelo-er](https://github.com/JaasielGuerra/Billetera-Electronica/blob/master/imagenes/diagrama-er.jpg)
+
 ## Módulos de aplicación
 ## Prototipo (aqui van los bocetos)
 
